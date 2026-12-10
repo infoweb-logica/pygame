@@ -15,7 +15,14 @@
 
 ## Projetos desenvolvidos por alunos
 ### 2026
+| Jogo | Vídeo | Apresentação | Repositório | Equipe |
+| ---- | ----- | ------------ | ----------- | ------ | 
+| PacMan   | ? | 10/12/2026 | [github]() |  - Allaphy<br>- Jennyfer |
+| Nebolous | ? | 10/12/2026 | [github](https://github.com/NoxHG/JapanGame) | - [Japão](https://github.com/NoxHG/) |
+
+
 - Azoth
+- 
 
 ---
 ### 2025
