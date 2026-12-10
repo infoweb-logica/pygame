@@ -15,14 +15,14 @@
 
 ## Projetos desenvolvidos por alunos
 ### 2026
-| Jogo | Vídeo | Apresentação | Repositório | Equipe |
-| ---- | ----- | ------------ | ----------- | ------ | 
-| PacMan   | ? | 10/12/2026 | [github](https://github.com/infoweb-logica/2026-pygame-pacman) |  - [Allaphy](https://github.com/allaphyricardo)<br>- [Jennyfer](https://github.com/Jenypr) |
-| Nebolous | ? | 10/12/2026 | [github](https://github.com/NoxHG/JapanGame) | - [Japão](https://github.com/NoxHG/) |
+| Jogo | Apresentação | Repositório | Vídeo | Equipe |
+| ---- | ------------ | ----------- | ----- | ------ | 
+| Cats Bound | 10/12/2026 | github | demo | - [Kauan](https://github.com/kkauankauan19x)<br>- [João Gabriel](https://github.com/jvsziinn)<br>- [M. Luyza](https://github.com/mari1aluyza) | 
+| PacMan     | 10/12/2026 | [github](https://github.com/infoweb-logica/2026-pygame-pacman) | [demo](https://github.com/infoweb-logica/2026-pygame-pacman/blob/main/demo.mp4) | - [Allaphy](https://github.com/allaphyricardo)<br>- [Jennyfer](https://github.com/Jenypr) |
+| Nebolous   | 10/12/2026 | [github](https://github.com/NoxHG/JapanGame)                   | demo | - [Japão](https://github.com/NoxHG/) |
+| together   | 10/12/2026 | [github](https://github.com/infoweb-logica/info-together)      | demo | - [Daniel A R](https://github.com/Daniel-rodrigues-coder)<br>- [David](https://github.com/DavidArmando00)<br>- [Eulla](https://github.com/EullaOliveira) |
 
 
-- Azoth
-- 
 
 ---
 ### 2025
