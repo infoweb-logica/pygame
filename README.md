@@ -17,7 +17,7 @@
 ### 2026
 | Jogo | Vídeo | Apresentação | Repositório | Equipe |
 | ---- | ----- | ------------ | ----------- | ------ | 
-| PacMan   | ? | 10/12/2026 | [github]() |  - Allaphy<br>- Jennyfer |
+| PacMan   | ? | 10/12/2026 | [github](https://github.com/infoweb-logica/2026-pygame-pacman) |  - [Allaphy](https://github.com/allaphyricardo)<br>- [Jennyfer](https://github.com/Jenypr) |
 | Nebolous | ? | 10/12/2026 | [github](https://github.com/NoxHG/JapanGame) | - [Japão](https://github.com/NoxHG/) |
 
 
